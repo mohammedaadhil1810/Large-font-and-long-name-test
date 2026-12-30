@@ -1,0 +1,9 @@
+Lesson 17 of my Full Stack Mobile App Development course at trainingtrains.com: testing screens with the largest font and a very long name.
+
+I opened five screens with a long made-up name and the largest font size. I found text that was cut off or overlapping, fixed each one, and kept before and after screenshots to show the difference.
+
+What I learned: a screen that looks fine in default settings can break for users who need bigger text.
+
+Code and README: [your repo link]
+
+#Flutter #MobileDevelopment #LearningInPublic #TrainingTrains
